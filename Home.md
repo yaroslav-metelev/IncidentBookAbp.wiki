@@ -4,7 +4,12 @@
 # Технические требования
 Сделать проект с использованием ABP.IO framework и подхода Domain Driven Design  
 https://abp.io/  
-https://abp.io/docs/latest/framework/architecture/domain-driven-design  
+
+Краткий гайд по DDD:  
+https://abp.io/docs/latest/framework/architecture/domain-driven-design   
+https://github.com/yaroslav-metelev/IncidentBookAbp/blob/main/Implementing_Domain_Driven_Design.pdf  
+
+Туториал:  
 https://abp.io/docs/latest/tutorials/book-store?UI=NG&DB=EF  
 
 Web-портал на Angular, БД PostgreSQL, Структура ABP-проекта: Application (Layered)   
