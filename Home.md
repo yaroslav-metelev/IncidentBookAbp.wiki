@@ -1,3 +1,6 @@
+# TODO
+Перед выполнением задания нужно скопировать (fork) этот репозиторий к себе на аккаунт github https://github.com/Jeos142
+
 # Технические требования
 Сделать проект с использованием ABP.IO framework и подхода Domain Driven Design  
 https://abp.io/  
